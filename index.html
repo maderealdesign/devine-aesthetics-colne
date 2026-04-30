@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devine Aesthetics | Colne, Lancashire</title>
+    <style>
+        :root { --gold: #c5a059; --bg: #fdfbf7; --text: #333; }
+        body { font-family: 'Helvetica Neue', sans-serif; background: var(--bg); color: var(--text); margin: 0; padding: 0; }
+        header { text-align: center; padding: 50px 20px; border-bottom: 2px solid var(--gold); }
+        h1 { font-size: 3rem; color: var(--gold); }
+        .services { padding: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+        .card { padding: 20px; background: white; border: 1px solid #eee; text-align: center; }
+        #ai-chat { position: fixed; bottom: 20px; right: 20px; width: 300px; height: 400px; background: white; border: 1px solid var(--gold); display: flex; flex-direction: column; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Devine Aesthetics</h1>
+        <p>Premium Cosmetic Treatments in Colne, Lancashire</p>
+    </header>
+    <div class="services">
+        <div class="card"><h2>Botox</h2></div>
+        <div class="card"><h2>Fillers</h2></div>
+        <div class="card"><h2>Permanent Brows</h2></div>
+        <div class="card"><h2>Lip Blush</h2></div>
+    </div>
+    <div id="ai-chat">
+        <div style="padding: 10px; background: var(--gold); color: white;">AI Assistant</div>
+        <div id="chat-content" style="flex: 1; padding: 10px;">Hello! How can I help you with your aesthetic needs today?</div>
+        <input type="text" placeholder="Ask a question..." style="padding: 10px;">
+    </div>
+</body>
+</html>
