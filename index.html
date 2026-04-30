@@ -4,31 +4,49 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Devine Aesthetics | Colne, Lancashire</title>
+    <script src="https://cdn.tailwindcss.com"></script>
     <style>
-        :root { --gold: #c5a059; --bg: #fdfbf7; --text: #333; }
-        body { font-family: 'Helvetica Neue', sans-serif; background: var(--bg); color: var(--text); margin: 0; padding: 0; }
-        header { text-align: center; padding: 50px 20px; border-bottom: 2px solid var(--gold); }
-        h1 { font-size: 3rem; color: var(--gold); }
-        .services { padding: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
-        .card { padding: 20px; background: white; border: 1px solid #eee; text-align: center; }
-        #ai-chat { position: fixed; bottom: 20px; right: 20px; width: 300px; height: 400px; background: white; border: 1px solid var(--gold); display: flex; flex-direction: column; }
+        .bg-aesthetic { background-color: #f5f0e6; }
+        .text-gold { color: #c5a059; }
+        .bg-gold { background-color: #c5a059; }
     </style>
 </head>
-<body>
-    <header>
-        <h1>Devine Aesthetics</h1>
-        <p>Premium Cosmetic Treatments in Colne, Lancashire</p>
+<body class="bg-aesthetic text-gray-800 font-sans">
+    <header class="p-6 text-center">
+        <h1 class="text-4xl font-light tracking-widest text-gold uppercase">Devine Aesthetics</h1>
+        <p class="text-sm mt-2">Colne, Lancashire</p>
     </header>
-    <div class="services">
-        <div class="card"><h2>Botox</h2></div>
-        <div class="card"><h2>Fillers</h2></div>
-        <div class="card"><h2>Permanent Brows</h2></div>
-        <div class="card"><h2>Lip Blush</h2></div>
-    </div>
-    <div id="ai-chat">
-        <div style="padding: 10px; background: var(--gold); color: white;">AI Assistant</div>
-        <div id="chat-content" style="flex: 1; padding: 10px;">Hello! How can I help you with your aesthetic needs today?</div>
-        <input type="text" placeholder="Ask a question..." style="padding: 10px;">
-    </div>
+
+    <main class="max-w-4xl mx-auto p-6">
+        <section class="text-center my-12">
+            <h2 class="text-3xl mb-6">Enhance Your Natural Beauty</h2>
+            <p class="text-lg mb-8">Professional aesthetic treatments tailored to you.</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="p-6 bg-white shadow-md">Botox</div>
+                <div class="p-6 bg-white shadow-md">Dermal Fillers</div>
+                <div class="p-6 bg-white shadow-md">Permanent Eyebrows</div>
+                <div class="p-6 bg-white shadow-md">Lip Blush</div>
+            </div>
+        </section>
+
+        <section id="booking" class="my-12">
+            <h3 class="text-2xl mb-4 text-center">Book Your Appointment</h3>
+            <div class="h-64 bg-gray-200 flex items-center justify-center border-2 border-dashed border-gold">
+                Calendly Widget Placeholder
+            </div>
+        </section>
+
+        <section id="chat" class="my-12">
+            <h3 class="text-2xl mb-4 text-center">AI Assistant</h3>
+            <div class="max-w-md mx-auto bg-white p-4 shadow-lg rounded">
+                <div class="h-48 border-b mb-4 overflow-y-auto"></div>
+                <input type="text" placeholder="Ask anything..." class="w-full p-2 border rounded">
+            </div>
+        </section>
+    </main>
+
+    <footer class="text-center py-6 text-sm">
+        &copy; 2026 Devine Aesthetics. All rights reserved.
+    </footer>
 </body>
 </html>
