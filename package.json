@@ -1,12 +1,25 @@
 {
   "name": "devine-aesthetics-colne",
   "version": "1.0.0",
-  "description": "",
+  "description": "A professional website for Devine Aesthetics, Colne, Lancashire.",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/maderealdesign/devine-aesthetics-colne.git"
+  },
+  "bugs": {
+    "url": "https://github.com/maderealdesign/devine-aesthetics-colne/issues"
+  },
+  "homepage": "https://github.com/maderealdesign/devine-aesthetics-colne#readme",
+  "devDependencies": {
+    "autoprefixer": "^10.5.0",
+    "postcss": "^8.5.13",
+    "tailwindcss": "^4.2.4"
+  }
 }
